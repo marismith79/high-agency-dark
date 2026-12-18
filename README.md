@@ -4,7 +4,15 @@ A dark-mode viewer for George Mack's [High Agency in 30 Minutes](https://www.hig
 
 ## Open the local viewer
 
-Run `python3 server.py` and open [the live viewer](http://127.0.0.1:8765/).
+You’ll need Git and Python 3. Clone the repo and start the local server:
+
+```sh
+git clone https://github.com/marismith79/high-agency-dark.git
+cd high-agency-dark
+python3 server.py
+```
+
+Open [http://127.0.0.1:8765/](http://127.0.0.1:8765/) in your browser. Press **Ctrl+C** in the terminal to stop the server.
 
 The viewer frames the original site at full viewport size and filters the entire frame. Every visit loads HighAgency.com directly. The filter also affects photos and videos in this view. Browser rules for cross-site frames still apply.
 
