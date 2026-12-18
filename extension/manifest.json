@@ -1,0 +1,13 @@
+{
+  "manifest_version": 3,
+  "name": "High Agency Dark Mode",
+  "version": "1.0.0",
+  "description": "Applies a dark color palette directly to the live High Agency site.",
+  "content_scripts": [
+    {
+      "matches": ["https://www.highagency.com/"],
+      "css": ["dark.css"],
+      "run_at": "document_start"
+    }
+  ]
+}

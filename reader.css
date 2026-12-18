@@ -1,0 +1,14 @@
+/* The live site occupies the entire viewport. */
+html, body {
+  margin: 0;
+  height: 100%;
+  background: #111214;
+}
+iframe {
+  display: block;
+  width: 100%;
+  height: 100%;
+  border: 0;
+  background: #fff;
+  filter: invert(1) hue-rotate(180deg);
+}

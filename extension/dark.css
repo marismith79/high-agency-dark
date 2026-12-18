@@ -1,0 +1,10 @@
+/* Transform the document colors without rewriting the original page. */
+html {
+  filter: invert(1) hue-rotate(180deg) !important;
+  background-color: #f4f3f1;
+}
+
+/* Restore natural colors for photos, videos, and third-party frames. */
+:is(img, video, canvas, iframe, .yt-placeholder):not(.yt-placeholder *) {
+  filter: hue-rotate(180deg) invert(1) !important;
+}
